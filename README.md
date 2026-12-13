@@ -53,6 +53,19 @@ Current difference: [582 HSK2012 words which are missing human audios](http://js
 * [Hugo Lopez](http://github.com/hugolpz), PLIDAM, INALCO -- Project management, repository, audio compression, file renaming
 * Nicolas Vion -- recording software & technical support
 
+### Citation
+
+If you use Chen Wang, Yue Tan, or both subsets :
+* [Audio-CMN](https://github.com/hugolpz/audio-cmn/) (CCBYSA-4.0, 2015), Chen Wang, Hugo Pierre Lopez.
+* [Audio-CMN](https://github.com/hugolpz/audio-cmn/) (CCBYSA-4.0, 2015), Yue Tan, Nicolas Vion, Hugo Pierre Lopez.
+* [Audio-CMN](https://github.com/hugolpz/audio-cmn/) (CCBYSA-4.0, 2015), Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez.
+
+(1) Your project should include the full citation.
+You may use formatting variations as you see fit : no brakets, no first name, etc.
+
+(2) You may provide shorter citation along with the audio itself, or none **if** the condition (1) is clearly accessible and visible in your About page or similar.
+
+
 ### Log
 * v.0.1.0: clean up data by deleting the cmn-*5.ext items since copies of cmn-*1.mp3
 * v.0.1.1: add ./18k-abr (<40MB), an optimized version of ./64kb with understable sound quality
