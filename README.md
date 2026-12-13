@@ -48,12 +48,12 @@ bash ./missing-audios.bash --help              # Tiny manual
 
 Current difference: [582 HSK2012 words which are missing human audios](http://jsfiddle.net/fduyws3x/2/). See files in `./lists/` .
 
-### Credits
-* Speakers -- see table upper
-* [Hugo Lopez](http://github.com/hugolpz), PLIDAM, INALCO -- Project management, repository, audio compression, file renaming
+### Roles
+* Yue Tan, Chen Wang -- Speakers, see table upper
+* [Hugo Lopez](http://github.com/hugolpz) -- Project management, repository, audio compression, file renaming
 * Nicolas Vion -- recording software & technical support
 
-### Citation
+### License
 
 If you use Chen Wang, Yue Tan, or both subsets :
 * [Audio-CMN](https://github.com/hugolpz/audio-cmn/) (CCBYSA-4.0, 2015), Chen Wang, Hugo Pierre Lopez.
@@ -65,12 +65,8 @@ You may use formatting variations as you see fit : no brakets, no first name, et
 
 (2) You may provide shorter citation along with the audio itself, or none **if** the condition (1) is clearly accessible and visible in your About page or similar.
 
-
 ### Log
 * v.0.1.0: clean up data by deleting the cmn-*5.ext items since copies of cmn-*1.mp3
 * v.0.1.1: add ./18k-abr (<40MB), an optimized version of ./64kb with understable sound quality
 * v.0.1.2: improve README.md ; Add ./lists/ and script for comparison with the HSK2012.
 * v.2.0.0: [BREAKING CHANGE] Merge back former /hskzi/ and /hsk/ back together. [Others]: fix for critical bug on some audios ; Add 24k and 96k ; share the conversion commands via compress-raw.bash
-
-### License
-* CC-by-sa. See table upper for authors.
